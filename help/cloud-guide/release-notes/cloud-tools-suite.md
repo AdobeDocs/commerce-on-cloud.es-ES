@@ -24,7 +24,7 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
-source-git-commit: b8340500872006bee0181c7bb92d89f0ff47abd7
+source-git-commit: 20c3ed7b632d940ccb63a4c1c506969867e72e36
 workflow-type: tm+mt
 source-wordcount: '233'
 ht-degree: 3%
@@ -37,7 +37,7 @@ Esta información de la versión detalla las mejoras más recientes de Cloud Too
 | ----------------- |----------| ---------------------------------------- | --------------------------- |
 | [paquete ece-tools](ece-tools-package.md) | 2002.2.15 | Un conjunto de scripts y herramientas diseñadas para administrar e implementar proyectos en la nube | [`magento/ece-tools`](https://github.com/magento/ece-tools/tree/2002.2.15) |
 | [Parches de nube para Commerce](cloud-patches.md) | 1.1.23 | Un conjunto de parches que mejoran la integración de todas las versiones de Adobe Commerce con los entornos en la nube. Este paquete incluye revisiones de Adobe Commerce y revisiones disponibles que se aplican cuando se usa `ece-tools` para implementar | `magento/magento-cloud-patches`, a través del repositorio del Compositor de Commerce en `repo.magento.com` (requiere un Adobe Commerce con derechos de infraestructura en la nube; consulte [Parches de nube para las notas de la versión de Commerce](cloud-patches.md)) |
-| [Cloud Docker para Commerce](cloud-docker.md) | 1.4.10 | Archivos de funcionalidad y configuración para imágenes de Docker para implementar Adobe Commerce en un entorno de nube local | [`magento/magento-cloud-docker`](https://github.com/magento/magento-cloud-docker/tree/1.4.10) |
+| [Cloud Docker para Commerce](cloud-docker.md) | 1.4.11 | Archivos de funcionalidad y configuración para imágenes de Docker para implementar Adobe Commerce en un entorno de nube local | [`magento/magento-cloud-docker`](https://github.com/magento/magento-cloud-docker/tree/1.4.11) |
 | [Componentes de nube de Commerce](cloud-components.md) | 1.1.4 | Funcionalidad principal extendida de Adobe Commerce para sitios implementados en la infraestructura en la nube | [`magento/magento-cloud-components`](https://github.com/magento/magento-cloud-components/tree/1.1.4) |
 
 Al actualizar a ECE-Tools 2002.1.0 o posterior, se actualiza automáticamente a las versiones más recientes de los otros paquetes, que son dependencias del paquete `ece-tools`. Consulte [Metapackage de nube](../development/overview.md#cloud-metapackage) para obtener una lista de dependencias.
